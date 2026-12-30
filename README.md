@@ -1,33 +1,68 @@
 <h1 align="center">Prashant Sharma</h1>
-<p align="center"><strong>Senior Software Engineer · Java and Spring Boot · Berlin, Germany</strong></p>
+<p align="center"><strong>Principal Engineer at Zalando · Berlin, Germany</strong></p>
+<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
-  <a href="https://github.com/PS00161093/PS00161093/blob/main/Prashant_Sharma_Resume.pdf">Résumé</a> ·
-  <a href="https://github.com/PS00161093?tab=repositories">GitHub repositories</a>
+  <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/PS00161093/ai-certifications">AI Certifications</a>
 </p>
 
-## About me
+I design and build customer-facing backend systems for Zalando Lounge, from cart and checkout to orders. My focus is service architecture, event-driven systems, and making production behaviour easier to understand.
 
-I build backend services for Zalando Lounge, with a focus on customer-facing e-commerce flows such as cart, checkout, and orders. I work on API design, service integrations, and production reliability. I enjoy tracing a request across services to understand where it slows down or fails.
+---
 
-## What I do
+<h2 align="center">Languages &amp; tools</h2>
 
-| Area | How I work |
-| --- | --- |
-| **Backend APIs** | Design REST API contracts and build Java and Spring Boot services. Handle validation, failure responses, and compatibility with existing clients. |
-| **Distributed systems** | Integrate HTTP and event-driven services. Use timeouts, retries, and circuit breakers where they fit the failure mode. |
-| **Production reliability** | Use logs, metrics, and traces to investigate errors and latency. Check how services behave when a dependency fails. |
-| **Testing and delivery** | Write unit and integration tests, review changes, and work with CI/CD, Docker, and Kubernetes. |
+<p align="center"><strong>Backend</strong><br><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring" title="Spring" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="Scala" title="Scala" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" title="Maven" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" title="Gradle" width="36" height="36">
+  <br><sub>Java · Spring · Scala · Go · Maven · Gradle</sub>
+</p>
 
-**Technologies I work with** · Java, Spring Boot, Spring MVC, Spring WebFlux, PostgreSQL, Kafka, Docker, Kubernetes, AWS, and Git.
+<p align="center"><strong>Data and messaging</strong><br><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" title="Kafka" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" title="RabbitMQ" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="Cassandra" title="Cassandra" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elasticsearch" title="Elasticsearch" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="36" height="36">
+  <br><sub>PostgreSQL · Redis · Kafka · RabbitMQ · Cassandra · Elasticsearch · Oracle</sub>
+</p>
 
-## Selected projects
+<p align="center"><strong>Cloud and delivery</strong><br><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" title="Jenkins" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" title="Bash" width="36" height="36">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" title="Nginx" width="36" height="36">
+  <br><sub>AWS · Kubernetes · Docker · Jenkins · Git · Bash · Nginx</sub>
+</p>
 
-| Project | What you'll find |
-| --- | --- |
-| [Spring Boot Reactive WebFlux](https://github.com/PS00161093/spring-boot-reactive-webflux) | Three Java microservices that communicate using Spring WebFlux and Project Reactor. |
-| [System Design](https://github.com/PS00161093/system-design) | My system design study repository. |
-| [LeetCode Solutions](https://github.com/PS00161093/leetcode-solutions) | Java solutions for practicing algorithms and data structures. |
-| [AI Certifications](https://github.com/PS00161093/ai-certifications) · [Udemy Certificates](https://github.com/PS00161093/udemy-certificates) | Certificates and records of my independent learning. |
+<p align="center"><strong>Observability and API tools</strong><br><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="Kibana" title="Kibana" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="36" height="36">
+  <br><sub>Grafana · Kibana · Postman</sub>
+</p>
 
-I'm currently learning more about functional programming, distributed systems, and system design.
+<h2 align="center">AI tools I use</h2>
+<p align="center">
+  <a href="https://github.com/features/copilot"><img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot"></a>
+  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-A64F36?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"></a>
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-3C356C?style=for-the-badge" alt="OpenAI Codex"></a>
+  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3159B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
+</p>
+<p align="center">Code exploration · Test design · Review · Debugging</p>
+
+## Explore my projects
+
+- [Spring Boot Reactive WebFlux](https://github.com/PS00161093/spring-boot-reactive-webflux) · Three Java services connected with Spring WebFlux and Project Reactor.
+- [System Design](https://github.com/PS00161093/system-design) · My system design study repository.
+- [LeetCode Solutions](https://github.com/PS00161093/leetcode-solutions) · Algorithms and data structures in Java.
