@@ -1,6 +1,6 @@
 <h1 align="center">Prashant Sharma</h1>
 <p align="center"><strong>Principal Engineer at Zalando · Berlin, Germany</strong></p>
-<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability</p>
+<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability · <strong>AI-Assisted Development</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
   <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
