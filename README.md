@@ -9,10 +9,10 @@
 
 I build distributed systems that scale to millions - and I use AI to build them faster. I design and build customer-facing backend systems for Zalando Lounge, from cart and checkout to orders. My focus is service architecture, event-driven systems, and making production behaviour easier to understand.
 
-- **Zalando SE** (2022 to present) · Principal Software Engineer (2027), Joined as Senior Software Engineer in 2022 · Berlin, Germany
-- **Thoughtworks** (2021 to 2022) · Senior Consultant · Pune, India
-- **John Deere** (2018 to 2021) · Senior Software Engineer · Pune, India
-- **Tech Mahindra** (2014 to 2017) · Software Engineer · Pune, India
+- <img src="https://corporate.zalando.com/themes/custom/zalando_rebrush/favicons/favicon-48x48.png" alt="" width="18" height="18"> **Zalando SE** (2022 to present) · Principal Software Engineer (2027), Joined as Senior Software Engineer in 2022 · Berlin, Germany
+- <img src="https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/favicon32x32.png" alt="" width="18" height="18"> **Thoughtworks** (2021 to 2022) · Senior Consultant · Pune, India
+- <img src="https://cdn.simpleicons.org/johndeere" alt="" width="18" height="18"> **John Deere** (2018 to 2021) · Senior Software Engineer · Pune, India
+- <img src="https://www.techmahindra.com/themes/custom/techm/favicon/favicon-96x96.png" alt="" width="18" height="18"> **Tech Mahindra** (2014 to 2017) · Software Engineer · Pune, India
 
 ---
 
