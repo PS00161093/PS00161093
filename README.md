@@ -56,6 +56,8 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
       <img src="https://img.shields.io/badge/HTTPie-22272E?style=flat-square&amp;logo=httpie&amp;logoColor=white" alt="HTTPie" title="HTTPie" height="20">
       <img src="https://img.shields.io/badge/JUnit-206B48?style=flat-square&amp;logo=junit5&amp;logoColor=white" alt="JUnit" title="JUnit" height="20">
       <img src="https://img.shields.io/badge/Mockito-526D31?style=flat-square" alt="Mockito" title="Mockito" height="20">
+      <img src="https://img.shields.io/badge/Lightstep-5A3DA0?style=flat-square" alt="Lightstep" title="Lightstep" height="20">
+      <img src="https://img.shields.io/badge/Dash0-263449?style=flat-square" alt="Dash0" title="Dash0" height="20">
     </td>
   </tr>
 </table>
