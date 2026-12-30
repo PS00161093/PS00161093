@@ -52,12 +52,12 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="32" height="32">
       <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="Kibana" title="Kibana" width="32" height="32">
       <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="32" height="32">
-      <br><sub>Grafana · Kibana · Postman</sub><br><br>
+      <img src="https://raw.githubusercontent.com/cncf/landscape/master/hosted_logos/lightstep.svg" alt="Lightstep" title="Lightstep" width="80">
+      <img src="https://cdn.simpleicons.org/dash0" alt="Dash0" title="Dash0" width="32" height="32">
+      <br><sub>Grafana · Kibana · Postman · Lightstep · Dash0</sub><br><br>
       <img src="https://img.shields.io/badge/HTTPie-22272E?style=flat-square&amp;logo=httpie&amp;logoColor=white" alt="HTTPie" title="HTTPie" height="20">
       <img src="https://img.shields.io/badge/JUnit-206B48?style=flat-square&amp;logo=junit5&amp;logoColor=white" alt="JUnit" title="JUnit" height="20">
       <img src="https://img.shields.io/badge/Mockito-526D31?style=flat-square" alt="Mockito" title="Mockito" height="20">
-      <img src="https://img.shields.io/badge/Lightstep-5A3DA0?style=flat-square" alt="Lightstep" title="Lightstep" height="20">
-      <img src="https://img.shields.io/badge/Dash0-263449?style=flat-square" alt="Dash0" title="Dash0" height="20">
     </td>
   </tr>
 </table>
