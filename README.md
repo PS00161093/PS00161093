@@ -7,7 +7,12 @@
   <a href="https://github.com/PS00161093/ai-certifications">AI Certifications</a>
 </p>
 
-I design and build customer-facing backend systems for Zalando Lounge, from cart and checkout to orders. My focus is service architecture, event-driven systems, and making production behaviour easier to understand.
+I build distributed systems that scale to millions - and I use AI to build them faster. I design and build customer-facing backend systems for Zalando Lounge, from cart and checkout to orders. My focus is service architecture, event-driven systems, and making production behaviour easier to understand.
+
+- **Zalando SE** (2022 to present) · Senior Software Engineer, now Principal Software Engineer
+- **Thoughtworks** (2021 to 2022) · Senior Consultant
+- **John Deere** (2018 to 2021) · Senior Software Engineer
+- **Tech Mahindra** (2014 to 2017) · Software Engineer
 
 ---
 
@@ -18,7 +23,6 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
   <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-3C356C?style=for-the-badge" alt="OpenAI Codex"></a>
   <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3159B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
 </p>
-<p align="center">Feature development · Code exploration · Test design · Review · Debugging</p>
 
 <h2 align="center">Languages &amp; tools</h2>
 
