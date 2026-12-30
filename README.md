@@ -1,6 +1,6 @@
 <h1 align="center">Prashant Sharma</h1>
 <p align="center"><strong>Principal Software Engineer at Zalando · Berlin, Germany</strong></p>
-<p align="center">12+ Years | AI-Augmented Engineer | Java 17/21 · Spring Boot · Microservices · Distributed Systems · Kafka · Kubernetes · AWS</p>
+<p align="center">12+ Years | AI-Augmented Engineer | Java 17/21 · Spring Boot · Microservices · Distributed Systems · Kafka · Kubernetes · AWS |</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
   <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
@@ -10,6 +10,15 @@
 I design and build customer-facing backend systems for Zalando Lounge, from cart and checkout to orders. My focus is service architecture, event-driven systems, and making production behaviour easier to understand.
 
 ---
+
+<h2 align="center">AI tools I use</h2>
+<p align="center">
+  <a href="https://github.com/features/copilot"><img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot"></a>
+  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-A64F36?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"></a>
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-3C356C?style=for-the-badge" alt="OpenAI Codex"></a>
+  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3159B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
+</p>
+<p align="center">Feature development · Code exploration · Test design · Review · Debugging</p>
 
 <h2 align="center">Languages &amp; tools</h2>
 
@@ -61,15 +70,6 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
     </td>
   </tr>
 </table>
-
-<h2 align="center">AI tools I use</h2>
-<p align="center">
-  <a href="https://github.com/features/copilot"><img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot"></a>
-  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-A64F36?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"></a>
-  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-3C356C?style=for-the-badge" alt="OpenAI Codex"></a>
-  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3159B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
-</p>
-<p align="center">Feature development · Code exploration · Test design · Review · Debugging</p>
 
 ## Explore my projects
 
