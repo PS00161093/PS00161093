@@ -1,6 +1,6 @@
 <h1 align="center">Prashant Sharma</h1>
 <p align="center"><strong>Principal Software Engineer at Zalando · Berlin, Germany</strong></p>
-<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability · AI-Assisted Development</p>
+<p align="center">Java &amp; Spring Boot · Distributed Systems · Operational Excellence · AI-Assisted Development</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
   <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
@@ -69,7 +69,7 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
   <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-3C356C?style=for-the-badge" alt="OpenAI Codex"></a>
   <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3159B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
 </p>
-<p align="center">Code exploration · Test design · Review · Debugging</p>
+<p align="center">Feature development · Code exploration · Test design · Review · Debugging</p>
 
 ## Explore my projects
 
