@@ -1,6 +1,6 @@
 <h1 align="center">Prashant Sharma</h1>
-<p align="center"><strong>Principal Engineer at Zalando · Berlin, Germany</strong></p>
-<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability · <strong>AI-Assisted Development</strong></p>
+<p align="center"><strong>Principal Software Engineer at Zalando · Berlin, Germany</strong></p>
+<p align="center">Java &amp; Spring Boot · Distributed Systems · Production Reliability · AI-Assisted Development</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
   <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
@@ -13,44 +13,52 @@ I design and build customer-facing backend systems for Zalando Lounge, from cart
 
 <h2 align="center">Languages &amp; tools</h2>
 
-<p align="center"><strong>Backend</strong><br><br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring" title="Spring" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="Scala" title="Scala" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" title="Maven" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" title="Gradle" width="36" height="36">
-  <br><sub>Java · Spring · Scala · Go · Maven · Gradle</sub>
-</p>
-
-<p align="center"><strong>Data and messaging</strong><br><br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" title="Kafka" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" title="RabbitMQ" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="Cassandra" title="Cassandra" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elasticsearch" title="Elasticsearch" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="36" height="36">
-  <br><sub>PostgreSQL · Redis · Kafka · RabbitMQ · Cassandra · Elasticsearch · Oracle</sub>
-</p>
-
-<p align="center"><strong>Cloud and delivery</strong><br><br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" title="Jenkins" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" title="Bash" width="36" height="36">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" title="Nginx" width="36" height="36">
-  <br><sub>AWS · Kubernetes · Docker · Jenkins · Git · Bash · Nginx</sub>
-</p>
-
-<p align="center"><strong>Observability and API tools</strong><br><br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="Kibana" title="Kibana" width="36" height="36">
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="36" height="36">
-  <br><sub>Grafana · Kibana · Postman</sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <strong>Backend</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring" title="Spring" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="Scala" title="Scala" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" title="Maven" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" title="Gradle" width="32" height="32">
+      <br><sub>Java · Spring · Scala · Go · Maven · Gradle</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <strong>Data and messaging</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" title="Kafka" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" title="RabbitMQ" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elasticsearch" title="Elasticsearch" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="32" height="32">
+      <br><sub>PostgreSQL · Redis · Kafka · RabbitMQ · Elasticsearch · Oracle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <strong>Cloud and delivery</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" title="Kubernetes" width="32" height="32">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" title="Jenkins" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" title="Bash" width="32" height="32">
+      <br><sub>AWS · Kubernetes · Docker · Jenkins · Git · Bash</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <strong>Testing, APIs &amp; observability</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="Kibana" title="Kibana" width="32" height="32">
+      <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="32" height="32">
+      <br><sub>Grafana · Kibana · Postman</sub><br><br>
+      <img src="https://img.shields.io/badge/HTTPie-22272E?style=flat-square&amp;logo=httpie&amp;logoColor=white" alt="HTTPie" title="HTTPie" height="20">
+      <img src="https://img.shields.io/badge/JUnit-206B48?style=flat-square&amp;logo=junit5&amp;logoColor=white" alt="JUnit" title="JUnit" height="20">
+      <img src="https://img.shields.io/badge/Mockito-526D31?style=flat-square" alt="Mockito" title="Mockito" height="20">
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">AI tools I use</h2>
 <p align="center">
