@@ -1,6 +1,6 @@
 <h1 align="center">Prashant Sharma</h1>
 <p align="center"><strong>Principal Software Engineer at Zalando · Berlin, Germany</strong></p>
-<p align="center">Java &amp; Spring Boot · Distributed Systems · Operational Excellence · AI-Assisted Development</p>
+<p align="center">12+ Years | AI-Augmented Engineer | Java 17/21 · Spring Boot · Microservices · Distributed Systems · Kafka · Kubernetes · AWS</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-sharma-software-engineer/">LinkedIn</a> ·
   <a href="https://github.com/PS00161093?tab=repositories">Repositories</a> ·
